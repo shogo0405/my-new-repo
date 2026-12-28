@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+{% block title %}
+Index
+{% endblock %}
+
+{% block headline %}
+{{title}}
+{% endblock %}
+
+{% block content %}
+<p>{{message}}</p>
+<p>Todal:{{ data | sum }}</p>
+<pre>{{data}}</pre>
+{% endblock %}
+
+{% block footer %}
+copyright 2019 SYODA-Tuyano.
+{% endblock %}

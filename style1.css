@@ -1,0 +1,17 @@
+.style {
+  display: flex;
+  flex-wrap: wrap;      /* 画面幅が狭いときに折り返す */
+  gap: 24px 32px;       /* 縦の間隔 24px、横の列同士の間隔 48px */
+  padding: 0;
+  margin: 0;
+}
+
+.style > div {
+  flex: 0 1 260px;
+  max-width: 100%;      /* 均等幅ではなく、中身に合わせた幅＋最大幅の目安にする */
+}
+
+.style ul {
+  padding-left: 20px;
+  margin: 0;
+}
